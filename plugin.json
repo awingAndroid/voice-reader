@@ -1,0 +1,12 @@
+{
+  "name": "voice-reader",
+  "displayName": "语音朗读面板",
+  "version": "3.0.0",
+  "description": "AGY 语音朗读插件：桌面置顶迷你悬浮栏 + 全局快捷键（Alt+→ 划选朗读 / Alt+← 全局暂停 / Alt+↓ 全部停止），支持自动挂起与收起圆球、切换对话自动静音及切回补读最新已完成任务、优先适配 DeepSeek 官方 TTS 与火山豆包及主/副 API 自动续力。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开语音朗读面板",
+    "打开语音朗读面板，朗读刚才的最新回复",
+    "用语音朗读面板打开当前工作区的 README 或文档"
+  ]
+}

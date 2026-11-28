@@ -1,0 +1,30 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.pytest_cache/
+
+# Node dependencies (keep dist/app.html tracked!)
+ui-src/node_modules/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
+*.swp
+
+# Local secrets & runtime data if ever tested inside plugin dir
+.env
+.env.*
+config.json
+audio_cache/
+pending_triggers/
+live_state.json
+global_control.json
+panel_heartbeats.json
+playback_state.json
+bg_task.json
+*.pid

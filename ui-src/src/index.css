@@ -1,0 +1,137 @@
+@import "tailwindcss";
+
+:root {
+  --vr-bg: var(--color-background-primary, #ffffff);
+  --vr-bg-2: var(--color-background-secondary, #f4f6f9);
+  --vr-bg-3: var(--color-background-tertiary, #eaedf2);
+  --vr-fg: var(--color-text-primary, #111827);
+  --vr-fg-2: var(--color-text-secondary, #4b5563);
+  --vr-fg-3: var(--color-text-tertiary, #9ca3af);
+  --vr-border: var(--color-border-primary, #e2e8f0);
+  --vr-accent: var(--color-ring-primary, #2563eb);
+  --vr-accent-fg: var(--color-text-inverse, #ffffff);
+  --vr-info-bg: var(--color-background-info, rgba(37, 99, 235, 0.1));
+  --vr-danger-bg: var(--color-background-danger, rgba(220, 38, 38, 0.12));
+  --vr-danger-fg: var(--color-text-danger, #dc2626);
+  --vr-warn-bg: var(--color-background-warning, rgba(217, 119, 6, 0.14));
+  --vr-warn-fg: var(--color-text-warning, #b45309);
+  --vr-success-bg: var(--color-background-success, rgba(22, 163, 74, 0.12));
+  --vr-success-fg: var(--color-text-success, #15803d);
+  --vr-hist-bg: rgba(234, 88, 12, 0.12);
+  --vr-hist-fg: #c2410c;
+  --vr-hist-border: rgba(234, 88, 12, 0.45);
+  --vr-hist-btn: #ea580c;
+  --vr-font: var(--font-sans, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif);
+}
+
+[data-theme="dark"] {
+  --vr-bg: var(--color-background-primary, #121417);
+  --vr-bg-2: var(--color-background-secondary, #1b1f24);
+  --vr-bg-3: var(--color-background-tertiary, #252a31);
+  --vr-fg: var(--color-text-primary, #f3f4f6);
+  --vr-fg-2: var(--color-text-secondary, #a1a1aa);
+  --vr-fg-3: var(--color-text-tertiary, #71717a);
+  --vr-border: var(--color-border-primary, #2d333b);
+  --vr-accent: var(--color-ring-primary, #3b82f6);
+  --vr-warn-fg: var(--color-text-warning, #fbbf24);
+  --vr-success-fg: var(--color-text-success, #4ade80);
+  --vr-hist-bg: rgba(249, 115, 22, 0.16);
+  --vr-hist-fg: #fb923c;
+  --vr-hist-border: rgba(249, 115, 22, 0.45);
+  --vr-hist-btn: #f97316;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: var(--vr-bg);
+  color: var(--vr-fg);
+  font-family: var(--vr-font);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--vr-border);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--vr-fg-3);
+}
+
+/* 60fps cursor sweep highlight classes */
+.vr-read-done {
+  background: rgba(37, 99, 235, 0.08);
+  border-radius: 3px;
+}
+[data-theme="dark"] .vr-read-done {
+  background: rgba(59, 130, 246, 0.12);
+}
+
+.vr-line-active {
+  background: rgba(37, 99, 235, 0.14);
+  border-radius: 3px;
+}
+[data-theme="dark"] .vr-line-active {
+  background: rgba(59, 130, 246, 0.18);
+}
+
+.vr-line-swept {
+  background: rgba(37, 99, 235, 0.28);
+  border-radius: 3px;
+}
+[data-theme="dark"] .vr-line-swept {
+  background: rgba(59, 130, 246, 0.38);
+}
+
+.vr-cursor {
+  display: inline-block;
+  width: 2px;
+  height: 1.15em;
+  vertical-align: -0.18em;
+  background: var(--vr-accent);
+  box-shadow: 0 0 6px var(--vr-accent);
+  margin: 0 1px;
+  animation: vr-blink 1s ease-in-out infinite;
+}
+
+@keyframes vr-blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+
+.vr-wave-bar {
+  display: inline-block;
+  width: 2.5px;
+  border-radius: 999px;
+  background: var(--vr-accent);
+  animation: vr-wave 0.9s ease-in-out infinite;
+}
+
+@keyframes vr-wave {
+  0%,
+  100% {
+    height: 4px;
+    opacity: 0.65;
+  }
+  50% {
+    height: 12px;
+    opacity: 1;
+  }
+}
